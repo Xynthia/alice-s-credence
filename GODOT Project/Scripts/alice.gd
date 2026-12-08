@@ -4,7 +4,7 @@ extends Node2D
 enum actions {LOOK_AT, USE, WALK_TO}
 enum thruthfull_states {THRUTHFULLY, HALF_TRUTHFULLY, NOT_TRUTHFULLY}
 
-# same order as thruthfull_states
+#SAMEorder as thruthfull_states
 const STATE_CUE_ENDINGS : Array[String] = ["_truthful", "_half", "_not"]
 
 @onready var wonderbar: Wonderbar = $Wonderbar
@@ -14,8 +14,7 @@ const STATE_CUE_ENDINGS : Array[String] = ["_truthful", "_half", "_not"]
 @onready var star: Sprite2D = $emotes/star
 
 var last_question_asked : String = "test"
-# cue names, the question cue in alice_room.dialogue plays them in order
-var reply_cues : Array[String]
+var reply_cues : Array[String] # cue names
 
 func _ready() -> void:
 	GameManager.alice = self

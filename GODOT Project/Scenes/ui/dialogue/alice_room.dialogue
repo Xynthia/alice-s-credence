@@ -33,8 +33,8 @@ Alice Liddell: I can't really use this, if I look at it, I might find more info.
 Alice Liddell: I have already gotten what I can get.
 => END
 
-# items, cue name is the item's dialogue_cue + _truthful / _half / _not
-# every one needs its => END or it runs on into the next cue
+# items, cue name is the item's dialogue_cue + _truthful/_half/_not
+# always needs '=> END' or it starts next one!
 
 ~ box_truthful
 Alice Liddell: It's a box, I should open it... [#star]

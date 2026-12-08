@@ -3,15 +3,16 @@
 [ext_resource type="Script" uid="uid://b1dhrrih8aklt" path="res://Scripts/question.gd" id="1_6dxlo"]
 [ext_resource type="Script" uid="uid://cijbmb0253tg1" path="res://Scripts/managers/word_manager.gd" id="2_5m7su"]
 [ext_resource type="Script" uid="uid://nj1hdjl1vob2" path="res://addons/drag_and_drop/scripts/drop_zone.gd" id="3_we8qs"]
-[ext_resource type="Script" uid="uid://b5wqxyc42r5u" path="res://addons/drag_and_drop/resources/drop_behaviors/drop_behavior_reject.gd" id="4_mg0t7"]
+[ext_resource type="Script" uid="uid://y8sd1ghet2un" path="res://addons/drag_and_drop/resources/drop_behaviors/drop_behavior_swap.gd" id="4_6dxlo"]
 [ext_resource type="Script" uid="uid://djdmnemxrx7bg" path="res://addons/drag_and_drop/resources/draggable_types/draggable_type.gd" id="5_1km1x"]
 [ext_resource type="PackedScene" uid="uid://b85g32gol80go" path="res://Scenes/slot_word.tscn" id="6_n5qbf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e2226"]
 size = Vector2(377, 390)
 
-[sub_resource type="Resource" id="Resource_37i2y"]
-script = ExtResource("4_mg0t7")
+[sub_resource type="Resource" id="Resource_pxfuw"]
+script = ExtResource("4_6dxlo")
+metadata/_custom_type_script = "uid://y8sd1ghet2un"
 
 [sub_resource type="Resource" id="Resource_jrfug"]
 script = ExtResource("5_1km1x")
@@ -159,7 +160,7 @@ shape = SubResource("RectangleShape2D_e2226")
 [node name="DropZone" type="Node2D" parent="wordmanager" unique_id=2001309452 node_paths=PackedStringArray("attach_spot")]
 script = ExtResource("3_we8qs")
 attach_spot = NodePath("..")
-drop_behavior = SubResource("Resource_37i2y")
+drop_behavior = SubResource("Resource_pxfuw")
 snap_style = 0
 accepted_draggable_types = Array[ExtResource("5_1km1x")]([SubResource("Resource_jrfug")])
 metadata/_custom_type_script = "uid://nj1hdjl1vob2"
